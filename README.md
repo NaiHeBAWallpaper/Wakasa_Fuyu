@@ -1,3 +1,5 @@
+![Wakasa Fuyu wallpaper preview](assets/loading.jpg)
+
 # Wakasa Fuyu
 
 A Blue Archive web wallpaper for Wallpaper Engine.
